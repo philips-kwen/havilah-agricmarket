@@ -1,0 +1,6 @@
+{
+  "name": "HavliahAgroCnnect",
+  "description": "Ghana Agricultural Marketplace – Farm-to-Consumer Digital Platform connecting farmers, producers, and buyers across Ghana with price negotiation, Paystack payments, and 16-region delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
