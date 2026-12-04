@@ -4,7 +4,7 @@ import {
   ShieldCheck, Star, DollarSign, TrendingUp, Package, Truck, 
   User, CheckCircle, AlertCircle, X, Plus, Filter, ArrowRight,
   Send, RefreshCw, BarChart3, Settings, HelpCircle, Heart, Share2,
-  Lock, Check, Menu, Globe, Award, ChevronRight, Sparkles
+  Lock, Check, Menu, Globe, Award, ChevronRight, Sparkles, LogOut, LogIn
 } from 'lucide-react';
 
 const GHANA_REGIONS = [
@@ -41,6 +41,117 @@ const CATEGORIES = [
   'Processed agricultural products',
   'Other'
 ];
+
+const TRANSLATIONS: any = {
+  en: {
+    tagline: "Connecting Farmers & Consumers Across All 16 Regions of Ghana",
+    support: "Support",
+    searchPlaceholder: "Search tomatoes, yams, maize, cocoa...",
+    searchBtn: "Search",
+    browse: "Browse Produce",
+    farmers: "Find Farmers",
+    bulk: "Bulk Orders",
+    negotiations: "Negotiations",
+    aiAdvisor: "AI Agro Advisor",
+    cart: "Cart",
+    heroTitle: "Connecting Ghana's Farmers to the People Who Need Their Produce.",
+    heroSubtitle: "Eliminating unnecessary intermediaries. Buy fresh vegetables, tubers, grains, and livestock directly from verified producers across all 16 regions with price negotiation and doorstep delivery.",
+    verifiedProducers: "100% Verified Producers",
+    priceNegotiation: "Direct Price Negotiation",
+    nationwideLogistics: "Nationwide Logistics (All 16 Regions)",
+    categoriesTitle: "Explore Agricultural Categories",
+    categoriesSub: "Freshly harvested produce grouped by category across Ghana",
+    featuredTitle: "Featured Fresh Produce",
+    featuredSub: "Directly listed by verified Ghanaian farmers and cooperatives",
+    askingPrice: "Asking Price",
+    available: "Available",
+    negotiate: "Negotiate",
+    addToCart: "Add to Cart",
+    howItWorks: "How HavliahAgroCnnect Works",
+    howItWorksSub: "Empowering farmers and bulk buyers with transparent direct-to-consumer trading"
+  },
+  twi: {
+    tagline: "Yɛka Aforidifo ne Apɔtuwfo bom wɔ Ghana Mantam 16 nyinaa",
+    support: "Mmoa",
+    searchPlaceholder: "Hwehwɛ tomatoes, aburo, bayere...",
+    searchBtn: "Hwehwɛ",
+    browse: "Hwehwɛ Nnuan",
+    farmers: "Hu Aforidifo",
+    bulk: "Tɔ Nneɛma Bebee",
+    negotiations: "Nkaebɔ",
+    aiAdvisor: "AI Afotu",
+    cart: "Tade",
+    heroTitle: "Yɛka Ghana Aforidifo bom ne wɔn a wohia nnɔbae no.",
+    heroSubtitle: "Tɔ nnɔbae a enni nkɔntanka biara fi aforidifo ankasa hɔ wɔ Ghana Mantam 16 nyinaa mu.",
+    verifiedProducers: "Aforidifo a Wɔagye Din",
+    priceNegotiation: "Bo Ka Mprɛnte",
+    nationwideLogistics: "Akwantuo wɔ Mantam Nyinaa",
+    categoriesTitle: "Hwehwɛ Nnuan Ahodoɔ",
+    categoriesSub: "Nnuan foforo a woteraa no Ghana asaase so",
+    featuredTitle: "Nnuan a Wɔpɛ Pa ara",
+    featuredSub: "Aforidifo ankasa nneɛma",
+    askingPrice: "Bo a Wɔsrɛ",
+    available: "Wɔwɔ hɔ",
+    negotiate: "Kasa Bo Ho",
+    addToCart: "Fa Hyɛ Tade Mu",
+    howItWorks: "Sɛnea HavliahAgroCnnect Yɛ Adwuma",
+    howItWorksSub: "Boa afuafo ne atɔfo"
+  },
+  ewe: {
+    tagline: "Kpe ɖo Ablɔɖedolawo kple Zãlawo ŋu le Ghana Nutome 16 katã",
+    support: "Kpekpeɖeŋu",
+    searchPlaceholder: "Di tomato, te, bli...",
+    searchBtn: "Di",
+    browse: "Kpɔ Nukuwo",
+    farmers: "Di Ablɔɖedolawo",
+    bulk: "Flé Agbɔsɔsɔ Gã",
+    negotiations: "Nunya",
+    aiAdvisor: "AI Aɖaŋuɖola",
+    cart: "Tiki",
+    heroTitle: "Ghana Ablɔɖedolawo kple amesiwo hia nukuwo ƒom ɖe ɖeka.",
+    heroSubtitle: "Flé nuku yeyewo tso ablɔɖedola vavãwo gbɔ le Ghana Nutome 16 katã me.",
+    verifiedProducers: "Ablɔɖedola Vavãwo",
+    priceNegotiation: "Asisi Kple Xɔse",
+    nationwideLogistics: "Nutome Ketɛ Katã",
+    categoriesTitle: "Kpɔ Nuku Akpa Vovovowo",
+    categoriesSub: "Nuku yeyewo le Ghana",
+    featuredTitle: "Nuku Titinawo",
+    featuredSub: "Tso ablɔɖedola vavãwo gbɔ",
+    askingPrice: "Asixɔxɔ",
+    available: "Le Alli",
+    negotiate: "De Asisi",
+    addToCart: "Tsɔ Tia Tiki",
+    howItWorks: "Ale Bɔ HavliahAgroCnnect Wɔ Dɔ",
+    howItWorksSub: "Kpe ɖo abɔʋalawo ŋu"
+  },
+  ga: {
+    tagline: "Kpa mɛi ni kpaa nii kɛ mɛi ni hiɛ ni miihiɛ nifeemɔ akɛ Ghana Wɔji 16",
+    support: "Bɔช่วยเหลือ",
+    searchPlaceholder: "Hala tamatisi, abolo...",
+    searchBtn: "Hala",
+    browse: "Nii ni yɔɔ",
+    farmers: "Nii Kpela",
+    bulk: "Nii Wulu",
+    negotiations: "Mli gbalɔ",
+    aiAdvisor: "AI Bɔfo",
+    cart: "Kã",
+    heroTitle: "Ghana nii-kpela kɛ mɛi ni hia nii kpe.",
+    heroSubtitle: "He ni fɛɛ ni yɔɔ Ghana Wɔji 16 mli.",
+    verifiedProducers: "Nii-kpela Anɔkwale",
+    priceNegotiation: "Mli Gbalɔ",
+    nationwideLogistics: "Wɔji Fɛɛ",
+    categoriesTitle: "Nii Akpa Fɛɛ",
+    categoriesSub: "Nii fɛɛ ni ba",
+    featuredTitle: "Nii Ni Kpakpa",
+    featuredSub: "Kɛ jɛ nii-kpela anɔkwale",
+    askingPrice: "Laa",
+    available: "Yɔɔ",
+    negotiate: "Gba Laa",
+    addToCart: "Tsɔ Kã Mli",
+    howItWorks: "Bɛ HavliahAgroCnnect Tsuɔ Nitsumɔ",
+    howItWorksSub: "Bɛ kpalɔ"
+  }
+};
 
 const INITIAL_PRODUCERS = [
   {
@@ -349,42 +460,63 @@ const INITIAL_DELIVERY_PARTNERS = [
 ];
 
 export default function App() {
-  const [activeTab, setActiveTab] = useState<'home' | 'browse' | 'producers' | 'bulk' | 'negotiations' | 'producer-portal' | 'admin-portal' | 'ai-advisor'>('home');
+  // Google Auth / Login State
+  const [currentUser, setCurrentUser] = useState<any>(() => {
+    const saved = localStorage.getItem('havilah_agro_user');
+    return saved ? JSON.parse(saved) : null;
+  });
+
+  const [activeTab, setActiveTab] = useState<'home' | 'browse' | 'producers' | 'bulk' | 'negotiations' | 'producer-portal' | 'admin-portal' | 'ai-advisor' | 'wishlist' | 'orders-tracker'>('home');
   const [selectedRole, setSelectedRole] = useState<'consumer' | 'producer' | 'admin'>('consumer');
-  
-  // Data states with localStorage fallback & persistence
+  const [currentLang, setCurrentLang] = useState<'en' | 'twi' | 'ewe' | 'ga'>('en');
+
+  // Data states with localStorage persistence
   const [products, setProducts] = useState<any[]>(() => {
-    const saved = localStorage.getItem('ghana_agro_products');
+    const saved = localStorage.getItem('havilah_agro_products');
     return saved ? JSON.parse(saved) : INITIAL_PRODUCTS;
   });
   const [producers, setProducers] = useState<any[]>(() => {
-    const saved = localStorage.getItem('ghana_agro_producers');
+    const saved = localStorage.getItem('havilah_agro_producers');
     return saved ? JSON.parse(saved) : INITIAL_PRODUCERS;
   });
   const [negotiations, setNegotiations] = useState<any[]>(() => {
-    const saved = localStorage.getItem('ghana_agro_negotiations');
+    const saved = localStorage.getItem('havilah_agro_negotiations');
     return saved ? JSON.parse(saved) : INITIAL_NEGOTIATIONS;
   });
   const [orders, setOrders] = useState<any[]>(() => {
-    const saved = localStorage.getItem('ghana_agro_orders');
+    const saved = localStorage.getItem('havilah_agro_orders');
     return saved ? JSON.parse(saved) : INITIAL_ORDERS;
   });
   const [cart, setCart] = useState<{ product: any; quantity: number; agreedPrice?: number }[]>([]);
+  const [wishlist, setWishlist] = useState<string[]>(() => {
+    const saved = localStorage.getItem('havilah_agro_wishlist');
+    return saved ? JSON.parse(saved) : [];
+  });
   const [deliveryPartners, setDeliveryPartners] = useState<any[]>(INITIAL_DELIVERY_PARTNERS);
 
   // Sync state to localStorage
   useEffect(() => {
-    localStorage.setItem('ghana_agro_products', JSON.stringify(products));
+    localStorage.setItem('havilah_agro_products', JSON.stringify(products));
   }, [products]);
   useEffect(() => {
-    localStorage.setItem('ghana_agro_producers', JSON.stringify(producers));
+    localStorage.setItem('havilah_agro_producers', JSON.stringify(producers));
   }, [producers]);
   useEffect(() => {
-    localStorage.setItem('ghana_agro_negotiations', JSON.stringify(negotiations));
+    localStorage.setItem('havilah_agro_negotiations', JSON.stringify(negotiations));
   }, [negotiations]);
   useEffect(() => {
-    localStorage.setItem('ghana_agro_orders', JSON.stringify(orders));
+    localStorage.setItem('havilah_agro_orders', JSON.stringify(orders));
   }, [orders]);
+  useEffect(() => {
+    localStorage.setItem('havilah_agro_wishlist', JSON.stringify(wishlist));
+  }, [wishlist]);
+  useEffect(() => {
+    if (currentUser) {
+      localStorage.setItem('havilah_agro_user', JSON.stringify(currentUser));
+    } else {
+      localStorage.removeItem('havilah_agro_user');
+    }
+  }, [currentUser]);
 
   // Filters & UI modals
   const [selectedCategory, setSelectedCategory] = useState('All Categories');
@@ -416,30 +548,33 @@ export default function App() {
   const [aiLoading, setAiLoading] = useState(false);
   const [aiResponse, setAiResponse] = useState('');
 
-  // Fetch initial data with graceful fallback
-  useEffect(() => {
-    const fetchData = async () => {
-      try {
-        const [prodRes, procRes, negRes, ordRes, delRes] = await Promise.all([
-          fetch('/api/products').then(r => r.json()).catch(() => null),
-          fetch('/api/producers').then(r => r.json()).catch(() => null),
-          fetch('/api/negotiations').then(r => r.json()).catch(() => null),
-          fetch('/api/orders').then(r => r.json()).catch(() => null),
-          fetch('/api/delivery-partners').then(r => r.json()).catch(() => null)
-        ]);
-        if (prodRes && Array.isArray(prodRes) && prodRes.length > 0) setProducts(prodRes);
-        if (procRes && Array.isArray(procRes) && procRes.length > 0) setProducers(procRes);
-        if (negRes && Array.isArray(negRes)) setNegotiations(negRes);
-        if (ordRes && Array.isArray(ordRes)) setOrders(ordRes);
-        if (delRes && Array.isArray(delRes)) setDeliveryPartners(delRes);
-      } catch (err) {
-        console.log('Using robust local state storage for marketplace data.');
-      }
+  const t = TRANSLATIONS[currentLang];
+
+  const handleGoogleLogin = () => {
+    const mockGoogleUser = {
+      name: 'Kwener Philips',
+      email: 'kwenorphilips@gmail.com',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200',
+      role: selectedRole
     };
-    fetchData();
-  }, []);
+    setCurrentUser(mockGoogleUser);
+  };
+
+  const handleLogout = () => {
+    setCurrentUser(null);
+  };
+
+  const toggleWishlist = (productId: string) => {
+    if (!currentUser) return;
+    if (wishlist.includes(productId)) {
+      setWishlist(wishlist.filter(id => id !== productId));
+    } else {
+      setWishlist([...wishlist, productId]);
+    }
+  };
 
   const addToCart = (product: any, quantity = 1, agreedPrice?: number) => {
+    if (!currentUser) return;
     const price = agreedPrice || product.pricePerUnit;
     const existing = cart.find(item => item.product.id === product.id);
     if (existing) {
@@ -456,7 +591,6 @@ export default function App() {
 
   const cartTotal = cart.reduce((sum, item) => sum + (item.agreedPrice || item.product.pricePerUnit) * item.quantity, 0);
 
-  // Handle Checkout submission
   const handleCheckoutSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const formData = new FormData(e.currentTarget);
@@ -468,10 +602,10 @@ export default function App() {
     const totalAmount = subtotal + deliveryFee;
 
     const newOrder = {
-      id: 'GH-AGRO-' + Math.floor(1000 + Math.random() * 9000),
-      buyerName: formData.get('buyerName'),
-      buyerPhone: formData.get('buyerPhone'),
-      buyerEmail: formData.get('buyerEmail') || 'buyer@gmail.com',
+      id: 'HAVILAH-' + Math.floor(1000 + Math.random() * 9000),
+      buyerName: formData.get('buyerName') || currentUser?.name,
+      buyerPhone: formData.get('buyerPhone') || '+233 24 999 8888',
+      buyerEmail: formData.get('buyerEmail') || currentUser?.email,
       deliveryAddress: formData.get('deliveryAddress'),
       region: formData.get('region'),
       district: 'Accra Metropolitan',
@@ -499,21 +633,12 @@ export default function App() {
       createdAt: new Date().toISOString()
     };
 
-    try {
-      await fetch('/api/orders', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(newOrder)
-      }).catch(() => {});
-    } catch (err) {}
-
     setOrders([newOrder, ...orders]);
     setCart([]);
     setCheckoutModalOpen(false);
-    alert(`Order ${newOrder.id} successfully placed and paid via Paystack! Paystack split payment & commission recorded.`);
+    alert(`Order ${newOrder.id} successfully placed and authorized via Paystack!`);
   };
 
-  // Create Product Submit
   const handleCreateProduct = async (e: React.FormEvent) => {
     e.preventDefault();
     const newProduct = {
@@ -531,22 +656,14 @@ export default function App() {
       createdAt: new Date().toISOString()
     };
 
-    try {
-      await fetch('/api/products', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(newProduct)
-      }).catch(() => {});
-    } catch (err) {}
-
     setProducts([newProduct, ...products]);
     alert('Product successfully published to HavliahAgroCnnect Marketplace!');
     setActiveTab('browse');
   };
 
-  // Submit Price Negotiation
   const handleNegotiationSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    if (!currentUser) return;
     const formData = new FormData(e.currentTarget);
     const proposedPrice = Number(formData.get('proposedPrice'));
     const quantity = Number(formData.get('quantity')) || 1;
@@ -556,8 +673,8 @@ export default function App() {
       productId: negotiateModalProduct.id,
       productName: negotiateModalProduct.name,
       productImage: negotiateModalProduct.images[0] || '',
-      buyerId: 'buyer-1',
-      buyerName: formData.get('buyerName') || 'Kwame Buyer',
+      buyerId: currentUser.email,
+      buyerName: currentUser.name,
       buyerPhone: formData.get('buyerPhone') || '+233 24 555 1234',
       producerId: negotiateModalProduct.producerId,
       producerName: negotiateModalProduct.producerName,
@@ -577,50 +694,12 @@ export default function App() {
       createdAt: new Date().toISOString()
     };
 
-    try {
-      await fetch('/api/negotiations', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(newNeg)
-      }).catch(() => {});
-    } catch (err) {}
-
     setNegotiations([newNeg, ...negotiations]);
     setNegotiateModalProduct(null);
-    alert('Price negotiation proposal submitted to producer successfully! You can track responses in negotiations tab.');
+    alert('Price negotiation proposal submitted to producer successfully!');
     setActiveTab('negotiations');
   };
 
-  // Respond to Negotiation (Accept / Reject / Counter)
-  const handleNegotiationAction = async (negId: string, action: string, customPrice?: number) => {
-    const inputVal = prompt(action === 'counter' ? 'Enter your counteroffer price in GHS (GH₵):' : 'Add an optional note to the other party:');
-    if (action === 'counter' && !inputVal) return;
-
-    setNegotiations(negotiations.map(neg => {
-      if (neg.id !== negId) return neg;
-      const price = action === 'counter' ? Number(inputVal) : neg.currentOfferPrice;
-      const status = action === 'accept' ? 'Accepted' : action === 'reject' ? 'Rejected' : 'Counter-offered';
-      const sender = 'producer';
-      const message = action === 'accept' ? 'Offer accepted! Proceed to checkout with agreed price.' : action === 'reject' ? 'Offer rejected by producer.' : `Counteroffer: GH₵ ${inputVal} per ${neg.unit}`;
-
-      return {
-        ...neg,
-        status,
-        currentOfferPrice: price,
-        history: [
-          ...neg.history,
-          {
-            sender,
-            price,
-            message: inputVal || message,
-            timestamp: new Date().toISOString()
-          }
-        ]
-      };
-    }));
-  };
-
-  // AI Advisor query
   const handleAiAsk = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!aiPrompt.trim()) return;
@@ -639,9 +718,8 @@ export default function App() {
         throw new Error('No response');
       }
     } catch (err) {
-      // Intelligent local agricultural advisory fallback for Ghana
       setTimeout(() => {
-        setAiResponse(`[HavliahAgroCnnect AI Agricultural Advisor]: Regarding your query ("${aiPrompt}"), in the Ghanaian agricultural context, we recommend consulting local district agricultural officers (MOFA). For crop health and yield optimization across Ghana's agro-ecological zones (Coastal, Forest, Transition, and Savannah), ensure appropriate fertilizer application (e.g. NPK and Urea for maize/tomatoes), regular soil moisture testing, and certified disease-resistant seeds from accredited seed producers in your region.`);
+        setAiResponse(`[HavliahAgroCnnect AI Advisor]: Regarding your query ("${aiPrompt}"), in the Ghanaian agricultural context, we recommend consulting MOFA extension officers. For optimal crop yield across Ghana's agro-ecological zones, ensure certified disease-resistant seeds and proper fertilization schedules.`);
         setAiLoading(false);
       }, 800);
       return;
@@ -659,6 +737,67 @@ export default function App() {
   const totalRevenue = orders.reduce((acc, o) => acc + o.totalAmount, 0);
   const totalCommission = orders.reduce((acc, o) => acc + o.platformCommission, 0);
 
+  // MANDATORY LOGIN GATEWAY IF NOT AUTHENTICATED
+  if (!currentUser) {
+    return (
+      <div className="min-h-screen bg-emerald-950 text-white flex flex-col items-center justify-center p-4 selection:bg-emerald-500 selection:text-white">
+        <div className="absolute inset-0 opacity-20 mix-blend-overlay">
+          <img 
+            src="https://images.unsplash.com/photo-1595974482597-4f6c4f7be134?auto=format&fit=crop&q=80&w=1600" 
+            alt="Ghana Agriculture" 
+            className="w-full h-full object-cover"
+          />
+        </div>
+
+        <div className="relative z-10 w-full max-w-md bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl p-8 shadow-2xl space-y-8 text-center">
+          <div className="w-20 h-20 bg-emerald-600 rounded-2xl flex items-center justify-center mx-auto shadow-lg shadow-emerald-600/40">
+            <Sprout className="w-10 h-10 text-white" />
+          </div>
+
+          <div className="space-y-2">
+            <span className="bg-emerald-800/80 text-emerald-200 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Ghana Agricultural Marketplace</span>
+            <h1 className="text-3xl font-extrabold tracking-tight text-white">HavliahAgroCnnect</h1>
+            <p className="text-xs text-stone-300 leading-relaxed">
+              Connect directly with farmers, producers, and agro-processors across all 16 regions of Ghana. Sign in with your Google account to access fresh produce, price negotiations, and secure orders.
+            </p>
+          </div>
+
+          <div className="space-y-4 pt-2">
+            <div className="text-left space-y-1">
+              <label className="text-xs font-bold text-stone-300">Select Account Role</label>
+              <select 
+                value={selectedRole} 
+                onChange={(e) => setSelectedRole(e.target.value as any)}
+                className="w-full bg-emerald-900/80 border border-emerald-700 text-white rounded-xl px-4 py-2.5 text-xs font-semibold focus:outline-none"
+              >
+                <option value="consumer">Consumer / Buyer</option>
+                <option value="producer">Producer / Farmer</option>
+                <option value="admin">Platform Administrator</option>
+              </select>
+            </div>
+
+            <button 
+              onClick={handleGoogleLogin}
+              className="w-full bg-white hover:bg-stone-100 text-stone-900 font-bold py-3.5 px-6 rounded-xl shadow-xl flex items-center justify-center gap-3 transition-all transform hover:scale-[1.02]"
+            >
+              <svg className="w-5 h-5" viewBox="0 0 24 24">
+                <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+                <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+                <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
+                <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
+              </svg>
+              <span>Continue with Google Account</span>
+            </button>
+          </div>
+
+          <div className="text-[11px] text-stone-400">
+            Secure Paystack Payments • 100% Verified Ghanaian Produce
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className="min-h-screen bg-stone-50 text-stone-900 font-sans flex flex-col selection:bg-emerald-500 selection:text-white">
       
@@ -667,22 +806,33 @@ export default function App() {
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
           <div className="flex items-center gap-2">
             <span className="bg-emerald-700 text-white font-bold px-2 py-0.5 rounded text-[10px]">GHANA AGRO</span>
-            <span>Connecting Farmers & Consumers Across All 16 Regions of Ghana 🇬🇭</span>
+            <span>{t.tagline} 🇬🇭</span>
           </div>
           <div className="flex items-center gap-4">
-            <span>Support: +233 30 200 0000</span>
-            <span>Paystack Momo & Card Secured</span>
-            <div className="flex items-center gap-1 font-semibold text-emerald-300">
-              <span>Role:</span>
+            {/* LANGUAGE SWITCHER */}
+            <div className="flex items-center gap-1.5 bg-emerald-800 px-2 py-0.5 rounded text-xs font-semibold">
+              <Globe className="w-3 h-3 text-emerald-300" />
               <select 
-                value={selectedRole} 
-                onChange={(e) => setSelectedRole(e.target.value as any)}
-                className="bg-emerald-800 text-white px-2 py-0.5 rounded text-xs border border-emerald-600 focus:outline-none"
+                value={currentLang} 
+                onChange={(e) => setCurrentLang(e.target.value as any)}
+                className="bg-transparent text-white border-none focus:outline-none cursor-pointer"
               >
-                <option value="consumer">Consumer / Buyer</option>
-                <option value="producer">Producer / Farmer</option>
-                <option value="admin">Platform Admin</option>
+                <option value="en" className="text-stone-900">English</option>
+                <option value="twi" className="text-stone-900">Twi</option>
+                <option value="ewe" className="text-stone-900">Ewe</option>
+                <option value="ga" className="text-stone-900">Ga</option>
               </select>
+            </div>
+
+            <span>{t.support}: +233 30 200 0000</span>
+
+            {/* AUTH USER PROFILE & LOGOUT */}
+            <div className="flex items-center gap-2 bg-emerald-800 px-2.5 py-1 rounded-lg text-white font-medium">
+              <img src={currentUser.avatar} alt="" className="w-4 h-4 rounded-full object-cover" />
+              <span className="truncate max-w-[120px]">{currentUser.name}</span>
+              <button onClick={handleLogout} className="text-emerald-300 hover:text-white ml-1" title="Log out">
+                <LogOut className="w-3.5 h-3.5" />
+              </button>
             </div>
           </div>
         </div>
@@ -705,24 +855,41 @@ export default function App() {
           </div>
 
           {/* Desktop Nav */}
-          <nav className="hidden md:flex items-center gap-1 font-medium text-sm text-stone-600">
+          <nav className="hidden lg:flex items-center gap-1 font-medium text-sm text-stone-600">
             <button onClick={() => setActiveTab('home')} className={`px-3 py-2 rounded-lg transition-colors ${activeTab === 'home' ? 'bg-emerald-50 text-emerald-800 font-semibold' : 'hover:bg-stone-100'}`}>Home</button>
-            <button onClick={() => setActiveTab('browse')} className={`px-3 py-2 rounded-lg transition-colors ${activeTab === 'browse' ? 'bg-emerald-50 text-emerald-800 font-semibold' : 'hover:bg-stone-100'}`}>Browse Produce</button>
-            <button onClick={() => setActiveTab('producers')} className={`px-3 py-2 rounded-lg transition-colors ${activeTab === 'producers' ? 'bg-emerald-50 text-emerald-800 font-semibold' : 'hover:bg-stone-100'}`}>Find Farmers</button>
-            <button onClick={() => setActiveTab('bulk')} className={`px-3 py-2 rounded-lg transition-colors ${activeTab === 'bulk' ? 'bg-emerald-50 text-emerald-800 font-semibold' : 'hover:bg-stone-100'}`}>Bulk Orders</button>
+            <button onClick={() => setActiveTab('browse')} className={`px-3 py-2 rounded-lg transition-colors ${activeTab === 'browse' ? 'bg-emerald-50 text-emerald-800 font-semibold' : 'hover:bg-stone-100'}`}>{t.browse}</button>
+            <button onClick={() => setActiveTab('producers')} className={`px-3 py-2 rounded-lg transition-colors ${activeTab === 'producers' ? 'bg-emerald-50 text-emerald-800 font-semibold' : 'hover:bg-stone-100'}`}>{t.farmers}</button>
+            <button onClick={() => setActiveTab('bulk')} className={`px-3 py-2 rounded-lg transition-colors ${activeTab === 'bulk' ? 'bg-emerald-50 text-emerald-800 font-semibold' : 'hover:bg-stone-100'}`}>{t.bulk}</button>
             <button onClick={() => setActiveTab('negotiations')} className={`px-3 py-2 rounded-lg transition-colors flex items-center gap-1.5 ${activeTab === 'negotiations' ? 'bg-emerald-50 text-emerald-800 font-semibold' : 'hover:bg-stone-100'}`}>
-              Negotiations
+              {t.negotiations}
               {negotiations.length > 0 && <span className="bg-emerald-600 text-white text-[10px] w-5 h-5 rounded-full flex items-center justify-center font-bold">{negotiations.length}</span>}
+            </button>
+            <button onClick={() => setActiveTab('orders-tracker')} className={`px-3 py-2 rounded-lg transition-colors flex items-center gap-1 ${activeTab === 'orders-tracker' ? 'bg-emerald-50 text-emerald-800 font-semibold' : 'hover:bg-stone-100'}`}>
+              <Truck className="w-4 h-4 text-emerald-700" />
+              <span>Track Orders ({orders.length})</span>
             </button>
             <button onClick={() => setActiveTab('ai-advisor')} className={`px-3 py-2 rounded-lg transition-colors text-amber-700 bg-amber-50 hover:bg-amber-100 font-semibold flex items-center gap-1`}>
               <Sparkles className="w-4 h-4" />
-              <span>AI Agro Advisor</span>
+              <span>{t.aiAdvisor}</span>
             </button>
           </nav>
 
           {/* Action Buttons */}
           <div className="flex items-center gap-3">
-            {selectedRole === 'producer' && (
+            <button 
+              onClick={() => setActiveTab('wishlist')}
+              className="relative p-2.5 rounded-xl border border-stone-200 bg-white hover:bg-stone-50 text-stone-700 transition-colors flex items-center gap-1.5"
+              title="Saved Wishlist"
+            >
+              <Heart className={`w-5 h-5 ${wishlist.length > 0 ? 'text-rose-600 fill-rose-600' : 'text-stone-400'}`} />
+              {wishlist.length > 0 && (
+                <span className="absolute -top-1.5 -right-1.5 bg-rose-600 text-white text-xs w-5 h-5 rounded-full flex items-center justify-center font-bold shadow">
+                  {wishlist.length}
+                </span>
+              )}
+            </button>
+
+            {currentUser.role === 'producer' && (
               <button 
                 onClick={() => setActiveTab('producer-portal')}
                 className="hidden lg:flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2 rounded-xl text-sm font-semibold shadow-sm transition-all"
@@ -732,7 +899,7 @@ export default function App() {
               </button>
             )}
 
-            {selectedRole === 'admin' && (
+            {currentUser.role === 'admin' && (
               <button 
                 onClick={() => setActiveTab('admin-portal')}
                 className="hidden lg:flex items-center gap-1.5 bg-stone-900 hover:bg-stone-800 text-white px-4 py-2 rounded-xl text-sm font-semibold shadow-sm transition-all"
@@ -747,7 +914,7 @@ export default function App() {
               className="relative p-2.5 rounded-xl border border-stone-200 bg-white hover:bg-stone-50 text-stone-700 transition-colors flex items-center gap-2"
             >
               <ShoppingCart className="w-5 h-5 text-emerald-700" />
-              <span className="hidden sm:inline font-semibold text-sm">Cart</span>
+              <span className="hidden sm:inline font-semibold text-sm">{t.cart}</span>
               {cart.length > 0 && (
                 <span className="absolute -top-1.5 -right-1.5 bg-emerald-600 text-white text-xs w-5 h-5 rounded-full flex items-center justify-center font-bold shadow">
                   {cart.reduce((sum, i) => sum + i.quantity, 0)}
@@ -777,10 +944,10 @@ export default function App() {
                   <span>Direct Farm-to-Consumer Platform • Paystack Secured</span>
                 </div>
                 <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight leading-tight">
-                  Connecting Ghana's Farmers to the People Who Need Their Produce.
+                  {t.heroTitle}
                 </h1>
                 <p className="text-lg sm:text-xl text-stone-300 max-w-3xl mx-auto font-normal">
-                  Eliminating unnecessary intermediaries. Buy fresh vegetables, tubers, grains, and livestock directly from verified producers in all 16 regions of Ghana with price negotiation and doorstep delivery.
+                  {t.heroSubtitle}
                 </p>
 
                 {/* SEARCH & FILTER WIDGET */}
@@ -789,7 +956,7 @@ export default function App() {
                     <Search className="w-5 h-5 text-stone-400 shrink-0" />
                     <input 
                       type="text" 
-                      placeholder="Search tomatoes, yams, maize, cocoa..." 
+                      placeholder={t.searchPlaceholder}
                       value={searchQuery}
                       onChange={(e) => setSearchQuery(e.target.value)}
                       className="w-full bg-transparent border-none focus:outline-none text-sm"
@@ -809,15 +976,15 @@ export default function App() {
                     onClick={() => setActiveTab('browse')}
                     className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-8 py-3 rounded-xl transition-all shadow-md shadow-emerald-600/30 flex items-center justify-center gap-2"
                   >
-                    <span>Search</span>
+                    <span>{t.searchBtn}</span>
                     <ArrowRight className="w-4 h-4" />
                   </button>
                 </div>
 
                 <div className="flex flex-wrap justify-center gap-6 pt-4 text-xs text-stone-300 font-medium">
-                  <div className="flex items-center gap-1.5"><ShieldCheck className="w-4 h-4 text-emerald-400" /> 100% Verified Producers</div>
-                  <div className="flex items-center gap-1.5"><DollarSign className="w-4 h-4 text-emerald-400" /> Direct Price Negotiation</div>
-                  <div className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-emerald-400" /> Nationwide Logistics (All 16 Regions)</div>
+                  <div className="flex items-center gap-1.5"><ShieldCheck className="w-4 h-4 text-emerald-400" /> {t.verifiedProducers}</div>
+                  <div className="flex items-center gap-1.5"><DollarSign className="w-4 h-4 text-emerald-400" /> {t.priceNegotiation}</div>
+                  <div className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-emerald-400" /> {t.nationwideLogistics}</div>
                 </div>
               </div>
             </div>
@@ -826,8 +993,8 @@ export default function App() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
               <div className="flex justify-between items-end mb-8">
                 <div>
-                  <h2 className="text-2xl sm:text-3xl font-bold text-stone-900 tracking-tight">Explore Agricultural Categories</h2>
-                  <p className="text-stone-500 text-sm mt-1">Freshly harvested produce grouped by category across Ghana</p>
+                  <h2 className="text-2xl sm:text-3xl font-bold text-stone-900 tracking-tight">{t.categoriesTitle}</h2>
+                  <p className="text-stone-500 text-sm mt-1">{t.categoriesSub}</p>
                 </div>
                 <button onClick={() => setActiveTab('browse')} className="text-emerald-700 hover:text-emerald-800 font-semibold text-sm flex items-center gap-1">
                   View All <ChevronRight className="w-4 h-4" />
@@ -855,8 +1022,8 @@ export default function App() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
               <div className="flex justify-between items-end mb-8">
                 <div>
-                  <h2 className="text-2xl sm:text-3xl font-bold text-stone-900 tracking-tight">Featured Fresh Produce</h2>
-                  <p className="text-stone-500 text-sm mt-1">Directly listed by verified Ghanaian farmers and cooperatives</p>
+                  <h2 className="text-2xl sm:text-3xl font-bold text-stone-900 tracking-tight">{t.featuredTitle}</h2>
+                  <p className="text-stone-500 text-sm mt-1">{t.featuredSub}</p>
                 </div>
                 <button onClick={() => setActiveTab('browse')} className="text-emerald-700 hover:text-emerald-800 font-semibold text-sm flex items-center gap-1">
                   Browse Marketplace <ChevronRight className="w-4 h-4" />
@@ -864,68 +1031,72 @@ export default function App() {
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                {products.map(product => (
-                  <div key={product.id} className="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-all group">
-                    <div className="relative h-52 overflow-hidden bg-stone-100">
-                      <img 
-                        src={product.images[0]} 
-                        alt={product.name}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
-                      />
-                      <span className="absolute top-3 left-3 bg-emerald-800/90 text-white text-[11px] font-bold px-2.5 py-1 rounded-lg backdrop-blur">
-                        {product.category}
-                      </span>
-                      {product.bulkDiscountPercent > 0 && (
-                        <span className="absolute top-3 right-3 bg-amber-500 text-white text-[11px] font-bold px-2.5 py-1 rounded-lg shadow">
-                          Bulk Discount {product.bulkDiscountPercent}%
+                {products.map(product => {
+                  const isWishlisted = wishlist.includes(product.id);
+                  return (
+                    <div key={product.id} className="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-all group">
+                      <div className="relative h-52 overflow-hidden bg-stone-100">
+                        <img 
+                          src={product.images[0]} 
+                          alt={product.name}
+                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
+                        />
+                        <span className="absolute top-3 left-3 bg-emerald-800/90 text-white text-[11px] font-bold px-2.5 py-1 rounded-lg backdrop-blur">
+                          {product.category}
                         </span>
-                      )}
-                    </div>
-                    
-                    <div className="p-5 flex-1 flex flex-col justify-between space-y-4">
-                      <div>
-                        <div className="flex items-center gap-1.5 text-xs text-stone-500 mb-1">
-                          <MapPin className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                          <span>{product.district}, {product.region}</span>
-                        </div>
-                        <h3 className="font-bold text-stone-900 text-base leading-snug line-clamp-2 group-hover:text-emerald-800">
-                          {product.name}
-                        </h3>
-                        <p className="text-xs text-stone-500 mt-1 line-clamp-2">{product.description}</p>
+                        <button 
+                          onClick={() => toggleWishlist(product.id)}
+                          className="absolute top-3 right-3 p-2 bg-white/90 backdrop-blur rounded-full shadow hover:bg-white transition-colors"
+                        >
+                          <Heart className={`w-4 h-4 ${isWishlisted ? 'text-rose-600 fill-rose-600' : 'text-stone-600'}`} />
+                        </button>
                       </div>
-
-                      <div className="pt-3 border-t border-stone-100 flex items-center justify-between">
+                      
+                      <div className="p-5 flex-1 flex flex-col justify-between space-y-4">
                         <div>
-                          <div className="text-xs text-stone-400 font-medium">Asking Price</div>
-                          <div className="text-lg font-extrabold text-emerald-800">
-                            GH₵ {product.pricePerUnit} <span className="text-xs font-normal text-stone-500">/ {product.unit}</span>
+                          <div className="flex items-center gap-1.5 text-xs text-stone-500 mb-1">
+                            <MapPin className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                            <span>{product.district}, {product.region}</span>
+                          </div>
+                          <h3 className="font-bold text-stone-900 text-base leading-snug line-clamp-2 group-hover:text-emerald-800">
+                            {product.name}
+                          </h3>
+                          <p className="text-xs text-stone-500 mt-1 line-clamp-2">{product.description}</p>
+                        </div>
+
+                        <div className="pt-3 border-t border-stone-100 flex items-center justify-between">
+                          <div>
+                            <div className="text-xs text-stone-400 font-medium">{t.askingPrice}</div>
+                            <div className="text-lg font-extrabold text-emerald-800">
+                              GH₵ {product.pricePerUnit} <span className="text-xs font-normal text-stone-500">/ {product.unit}</span>
+                            </div>
+                          </div>
+                          <div className="text-right">
+                            <div className="text-xs text-stone-400 font-medium">{t.available}</div>
+                            <div className="text-sm font-bold text-stone-700">{product.availableQuantity} {product.unit}</div>
                           </div>
                         </div>
-                        <div className="text-right">
-                          <div className="text-xs text-stone-400 font-medium">Available</div>
-                          <div className="text-sm font-bold text-stone-700">{product.availableQuantity} {product.unit}</div>
+
+                        <div className="grid grid-cols-2 gap-2 pt-2">
+                          <button 
+                            onClick={() => setNegotiateModalProduct(product)}
+                            className="bg-amber-50 hover:bg-amber-100 text-amber-800 font-bold py-2.5 px-3 rounded-xl text-xs transition-colors flex items-center justify-center gap-1.5 border border-amber-200"
+                          >
+                            <TrendingUp className="w-3.5 h-3.5" />
+                            <span>{t.negotiate}</span>
+                          </button>
+                          <button 
+                            onClick={() => addToCart(product, 1)}
+                            className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 px-3 rounded-xl text-xs transition-colors flex items-center justify-center gap-1.5 shadow-sm"
+                          >
+                            <ShoppingCart className="w-3.5 h-3.5" />
+                            <span>{t.addToCart}</span>
+                          </button>
                         </div>
                       </div>
-
-                      <div className="grid grid-cols-2 gap-2 pt-2">
-                        <button 
-                          onClick={() => setNegotiateModalProduct(product)}
-                          className="bg-amber-50 hover:bg-amber-100 text-amber-800 font-bold py-2.5 px-3 rounded-xl text-xs transition-colors flex items-center justify-center gap-1.5 border border-amber-200"
-                        >
-                          <TrendingUp className="w-3.5 h-3.5" />
-                          <span>Negotiate</span>
-                        </button>
-                        <button 
-                          onClick={() => addToCart(product, 1)}
-                          className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 px-3 rounded-xl text-xs transition-colors flex items-center justify-center gap-1.5 shadow-sm"
-                        >
-                          <ShoppingCart className="w-3.5 h-3.5" />
-                          <span>Add to Cart</span>
-                        </button>
-                      </div>
                     </div>
-                  </div>
-                ))}
+                  );
+                })}
               </div>
             </div>
 
@@ -933,8 +1104,8 @@ export default function App() {
             <div className="bg-emerald-900 text-white py-16 px-4 sm:px-6 lg:px-8 my-16">
               <div className="max-w-7xl mx-auto">
                 <div className="text-center max-w-3xl mx-auto mb-16">
-                  <h2 className="text-3xl font-bold tracking-tight">How HavliahAgroCnnect Works</h2>
-                  <p className="text-emerald-200 text-sm mt-2">Empowering farmers and bulk buyers with transparent direct-to-consumer trading</p>
+                  <h2 className="text-3xl font-bold tracking-tight">{t.howItWorks}</h2>
+                  <p className="text-emerald-200 text-sm mt-2">{t.howItWorksSub}</p>
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
@@ -1009,75 +1180,197 @@ export default function App() {
 
             {/* PRODUCT GRID */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-              {filteredProducts.map(product => (
-                <div key={product.id} className="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-all group">
-                  <div className="relative h-56 overflow-hidden bg-stone-100">
-                    <img 
-                      src={product.images[0]} 
-                      alt={product.name}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
-                    />
-                    <span className="absolute top-3 left-3 bg-emerald-800/90 text-white text-[11px] font-bold px-2.5 py-1 rounded-lg backdrop-blur">
-                      {product.category}
-                    </span>
-                  </div>
-                  
-                  <div className="p-5 flex-1 flex flex-col justify-between space-y-4">
-                    <div>
-                      <div className="flex items-center justify-between text-xs text-stone-500 mb-1">
-                        <span className="flex items-center gap-1 font-semibold text-emerald-800">
-                          <MapPin className="w-3.5 h-3.5 text-emerald-600" />
-                          {product.district}, {product.region}
-                        </span>
-                        <span>Harvest: {product.harvestDate}</span>
-                      </div>
-                      <h3 className="font-bold text-stone-900 text-base leading-snug group-hover:text-emerald-800">
-                        {product.name}
-                      </h3>
-                      <p className="text-xs text-stone-500 mt-1 line-clamp-2">{product.description}</p>
-                      
-                      <div className="mt-3 flex items-center gap-2 bg-stone-50 p-2.5 rounded-xl border border-stone-100">
-                        <div className="w-8 h-8 rounded-full bg-emerald-700 text-white font-bold flex items-center justify-center text-xs">
-                          {product.producerName.charAt(0)}
+              {filteredProducts.map(product => {
+                const isWishlisted = wishlist.includes(product.id);
+                return (
+                  <div key={product.id} className="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-all group">
+                    <div className="relative h-56 overflow-hidden bg-stone-100">
+                      <img 
+                        src={product.images[0]} 
+                        alt={product.name}
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
+                      />
+                      <span className="absolute top-3 left-3 bg-emerald-800/90 text-white text-[11px] font-bold px-2.5 py-1 rounded-lg backdrop-blur">
+                        {product.category}
+                      </span>
+                      <button 
+                        onClick={() => toggleWishlist(product.id)}
+                        className="absolute top-3 right-3 p-2 bg-white/95 backdrop-blur rounded-full shadow hover:bg-white"
+                      >
+                        <Heart className={`w-4 h-4 ${isWishlisted ? 'text-rose-600 fill-rose-600' : 'text-stone-600'}`} />
+                      </button>
+                    </div>
+                    
+                    <div className="p-5 flex-1 flex flex-col justify-between space-y-4">
+                      <div>
+                        <div className="flex items-center justify-between text-xs text-stone-500 mb-1">
+                          <span className="flex items-center gap-1 font-semibold text-emerald-800">
+                            <MapPin className="w-3.5 h-3.5 text-emerald-600" />
+                            {product.district}, {product.region}
+                          </span>
+                          <span>Harvest: {product.harvestDate}</span>
                         </div>
-                        <div className="flex-1 overflow-hidden">
-                          <div className="text-xs font-bold text-stone-800 truncate">{product.producerName}</div>
-                          <div className="text-[10px] text-emerald-700 flex items-center gap-1">
-                            <ShieldCheck className="w-3 h-3" /> Verified Producer • WhatsApp: {product.producerWhatsapp}
+                        <h3 className="font-bold text-stone-900 text-base leading-snug group-hover:text-emerald-800">
+                          {product.name}
+                        </h3>
+                        <p className="text-xs text-stone-500 mt-1 line-clamp-2">{product.description}</p>
+                        
+                        <div className="mt-3 flex items-center gap-2 bg-stone-50 p-2.5 rounded-xl border border-stone-100">
+                          <div className="w-8 h-8 rounded-full bg-emerald-700 text-white font-bold flex items-center justify-center text-xs">
+                            {product.producerName.charAt(0)}
+                          </div>
+                          <div className="flex-1 overflow-hidden">
+                            <div className="text-xs font-bold text-stone-800 truncate">{product.producerName}</div>
+                            <div className="text-[10px] text-emerald-700 flex items-center gap-1">
+                              <ShieldCheck className="w-3 h-3" /> Verified Producer • WhatsApp: {product.producerWhatsapp}
+                            </div>
                           </div>
                         </div>
                       </div>
-                    </div>
 
-                    <div className="pt-3 border-t border-stone-100 flex items-center justify-between">
-                      <div>
-                        <div className="text-xs text-stone-400 font-medium">Asking Price</div>
-                        <div className="text-xl font-extrabold text-emerald-800">
-                          GH₵ {product.pricePerUnit} <span className="text-xs font-normal text-stone-500">/ {product.unit}</span>
+                      <div className="pt-3 border-t border-stone-100 flex items-center justify-between">
+                        <div>
+                          <div className="text-xs text-stone-400 font-medium">Asking Price</div>
+                          <div className="text-xl font-extrabold text-emerald-800">
+                            GH₵ {product.pricePerUnit} <span className="text-xs font-normal text-stone-500">/ {product.unit}</span>
+                          </div>
+                        </div>
+                        <div className="text-right">
+                          <div className="text-xs text-stone-400 font-medium">Available Qty</div>
+                          <div className="text-sm font-bold text-stone-700">{product.availableQuantity} {product.unit}</div>
                         </div>
                       </div>
-                      <div className="text-right">
-                        <div className="text-xs text-stone-400 font-medium">Available Qty</div>
-                        <div className="text-sm font-bold text-stone-700">{product.availableQuantity} {product.unit}</div>
+
+                      <div className="grid grid-cols-2 gap-2 pt-2">
+                        <button 
+                          onClick={() => setNegotiateModalProduct(product)}
+                          className="bg-amber-50 hover:bg-amber-100 text-amber-800 font-bold py-2.5 px-3 rounded-xl text-xs transition-colors flex items-center justify-center gap-1.5 border border-amber-200"
+                        >
+                          <TrendingUp className="w-3.5 h-3.5" />
+                          <span>Negotiate Price</span>
+                        </button>
+                        <button 
+                          onClick={() => addToCart(product, 1)}
+                          className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 px-3 rounded-xl text-xs transition-colors flex items-center justify-center gap-1.5 shadow-sm"
+                        >
+                          <ShoppingCart className="w-3.5 h-3.5" />
+                          <span>Add to Cart</span>
+                        </button>
                       </div>
                     </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        )}
 
-                    <div className="grid grid-cols-2 gap-2 pt-2">
+        {activeTab === 'wishlist' && (
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
+            <div className="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm flex justify-between items-center">
+              <div>
+                <h2 className="text-2xl font-bold text-stone-900">Saved Wishlist & Favorite Produce</h2>
+                <p className="text-stone-500 text-sm mt-1">Quickly access products you have bookmarked for future purchases</p>
+              </div>
+              <div className="bg-rose-50 text-rose-800 text-xs font-bold px-3 py-1.5 rounded-xl border border-rose-200">
+                Saved Items: {wishlist.length}
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              {wishlist.length === 0 ? (
+                <div className="sm:col-span-3 bg-white p-12 rounded-2xl border border-stone-200 text-center space-y-3">
+                  <Heart className="w-12 h-12 text-stone-300 mx-auto" />
+                  <h3 className="font-bold text-stone-700 text-base">Your wishlist is empty</h3>
+                  <p className="text-xs text-stone-500 max-w-md mx-auto">Click the heart icon on any produce card to save it to your wishlist for later.</p>
+                </div>
+              ) : (
+                products.filter(p => wishlist.includes(p.id)).map(product => (
+                  <div key={product.id} className="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden flex flex-col">
+                    <div className="relative h-48 bg-stone-100">
+                      <img src={product.images[0]} alt="" className="w-full h-full object-cover" />
                       <button 
-                        onClick={() => setNegotiateModalProduct(product)}
-                        className="bg-amber-50 hover:bg-amber-100 text-amber-800 font-bold py-2.5 px-3 rounded-xl text-xs transition-colors flex items-center justify-center gap-1.5 border border-amber-200"
+                        onClick={() => toggleWishlist(product.id)}
+                        className="absolute top-3 right-3 p-2 bg-white/95 backdrop-blur rounded-full shadow hover:bg-white"
                       >
-                        <TrendingUp className="w-3.5 h-3.5" />
-                        <span>Negotiate Price</span>
-                      </button>
-                      <button 
-                        onClick={() => addToCart(product, 1)}
-                        className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 px-3 rounded-xl text-xs transition-colors flex items-center justify-center gap-1.5 shadow-sm"
-                      >
-                        <ShoppingCart className="w-3.5 h-3.5" />
-                        <span>Add to Cart</span>
+                        <Heart className="w-4 h-4 text-rose-600 fill-rose-600" />
                       </button>
                     </div>
+                    <div className="p-5 flex-1 flex flex-col justify-between space-y-3">
+                      <div>
+                        <h3 className="font-bold text-stone-900 text-base">{product.name}</h3>
+                        <p className="text-xs text-emerald-800 font-bold mt-1">GH₵ {product.pricePerUnit} / {product.unit}</p>
+                      </div>
+                      <button 
+                        onClick={() => addToCart(product, 1)}
+                        className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 rounded-xl text-xs flex items-center justify-center gap-1.5 shadow-sm"
+                      >
+                        <ShoppingCart className="w-3.5 h-3.5" /> Move to Cart
+                      </button>
+                    </div>
+                  </div>
+                ))
+              )}
+            </div>
+          </div>
+        )}
+
+        {activeTab === 'orders-tracker' && (
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
+            <div className="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm flex justify-between items-center">
+              <div>
+                <h2 className="text-2xl font-bold text-stone-900">Order Tracking & Delivery Status</h2>
+                <p className="text-stone-500 text-sm mt-1">Track your active agricultural produce orders across all 16 regions of Ghana</p>
+              </div>
+              <div className="bg-emerald-50 text-emerald-800 text-xs font-bold px-3 py-1.5 rounded-xl border border-emerald-200">
+                Total Orders: {orders.length}
+              </div>
+            </div>
+
+            <div className="space-y-6">
+              {orders.map(order => (
+                <div key={order.id} className="bg-white rounded-2xl border border-stone-200 shadow-sm p-6 space-y-6">
+                  <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 pb-4 border-b border-stone-100">
+                    <div>
+                      <div className="flex items-center gap-2">
+                        <h3 className="font-bold text-stone-900 text-lg">Order #{order.id}</h3>
+                        <span className="bg-emerald-100 text-emerald-800 text-xs font-bold px-2.5 py-0.5 rounded-full">{order.orderStatus}</span>
+                      </div>
+                      <p className="text-xs text-stone-500 mt-1">Placed on: {new Date(order.createdAt).toLocaleString()} • Delivery Partner: {order.deliveryPartner}</p>
+                    </div>
+                    <div className="text-right">
+                      <div className="text-xs text-stone-400">Total Paid (Paystack)</div>
+                      <div className="text-xl font-extrabold text-emerald-800">GH₵ {order.totalAmount.toLocaleString()}</div>
+                    </div>
+                  </div>
+
+                  {/* TIMELINE PROGRESS */}
+                  <div className="space-y-2">
+                    <div className="text-xs font-bold text-stone-700 uppercase">Live Delivery Timeline</div>
+                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
+                      <div className={`p-3 rounded-xl border ${order.orderStatus !== 'Pending Payment' ? 'bg-emerald-50 border-emerald-300 text-emerald-900 font-bold' : 'bg-stone-50 border-stone-200 text-stone-400'}`}>
+                        1. Payment Confirmed
+                      </div>
+                      <div className={`p-3 rounded-xl border ${['Processing', 'Ready for Pickup', 'Dispatched', 'In Transit', 'Delivered'].includes(order.orderStatus) ? 'bg-emerald-50 border-emerald-300 text-emerald-900 font-bold' : 'bg-stone-50 border-stone-200 text-stone-400'}`}>
+                        2. Producer Processing
+                      </div>
+                      <div className={`p-3 rounded-xl border ${['Dispatched', 'In Transit', 'Delivered'].includes(order.orderStatus) ? 'bg-emerald-50 border-emerald-300 text-emerald-900 font-bold' : 'bg-stone-50 border-stone-200 text-stone-400'}`}>
+                        3. Dispatched & In Transit
+                      </div>
+                      <div className={`p-3 rounded-xl border ${order.orderStatus === 'Delivered' ? 'bg-emerald-50 border-emerald-300 text-emerald-900 font-bold' : 'bg-stone-50 border-stone-200 text-stone-400'}`}>
+                        4. Doorstep Delivered
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="pt-4 border-t border-stone-100 flex items-center justify-between text-xs text-stone-600">
+                    <div>Delivery Address: <span className="font-semibold text-stone-900">{order.deliveryAddress}, {order.region}</span></div>
+                    <button 
+                      onClick={() => alert(`Order #${order.id} is managed by ${order.deliveryPartner}. Driver contact: +233 24 000 1122`)}
+                      className="bg-stone-100 hover:bg-stone-200 font-bold px-4 py-2 rounded-xl text-stone-800 transition-colors"
+                    >
+                      Contact Logistics Driver
+                    </button>
                   </div>
                 </div>
               ))}
@@ -1227,7 +1520,6 @@ export default function App() {
                 <div className="bg-white p-12 rounded-2xl border border-stone-200 text-center space-y-3">
                   <TrendingUp className="w-12 h-12 text-stone-300 mx-auto" />
                   <h3 className="font-bold text-stone-700 text-base">No price negotiations active yet</h3>
-                  <p className="text-xs text-stone-500 max-w-md mx-auto">Click "Negotiate Price" on any product listing in the marketplace to propose your custom price and quantity directly with the farmer.</p>
                 </div>
               ) : (
                 negotiations.map(neg => (
@@ -1261,47 +1553,6 @@ export default function App() {
                           </button>
                         )}
                       </div>
-                    </div>
-
-                    {/* NEGOTIATION CHAT TIMELINE */}
-                    <div className="space-y-3 bg-stone-50 p-4 rounded-xl border border-stone-100">
-                      <h4 className="text-xs font-bold text-stone-600 uppercase tracking-wider">Bargaining History</h4>
-                      <div className="space-y-2">
-                        {neg.history.map((h: any, idx: number) => (
-                          <div key={idx} className={`p-3 rounded-xl text-xs ${h.sender === 'buyer' ? 'bg-white border border-stone-200 ml-4' : 'bg-emerald-50 border border-emerald-200 mr-4'}`}>
-                            <div className="flex justify-between font-bold text-stone-700 mb-1">
-                              <span>{h.sender === 'buyer' ? neg.buyerName : neg.producerName} ({h.sender})</span>
-                              <span className="text-emerald-800">Proposed Price: GH₵ {h.price} / {neg.unit}</span>
-                            </div>
-                            <p className="text-stone-600">{h.message}</p>
-                            <span className="text-[10px] text-stone-400 mt-1 block">{new Date(h.timestamp).toLocaleString()}</span>
-                          </div>
-                        ))}
-                      </div>
-
-                      {/* ACTION BUTTONS FOR PRODUCER / BUYER */}
-                      {neg.status !== 'Accepted' && neg.status !== 'Rejected' && (
-                        <div className="flex flex-wrap gap-2 pt-3 border-t border-stone-200">
-                          <button 
-                            onClick={() => handleNegotiationAction(neg.id, 'accept')}
-                            className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-4 py-2 rounded-xl text-xs flex items-center gap-1 shadow-sm"
-                          >
-                            <Check className="w-3.5 h-3.5" /> Accept Offer (GH₵ {neg.currentOfferPrice})
-                          </button>
-                          <button 
-                            onClick={() => handleNegotiationAction(neg.id, 'counter')}
-                            className="bg-amber-600 hover:bg-amber-700 text-white font-bold px-4 py-2 rounded-xl text-xs flex items-center gap-1 shadow-sm"
-                          >
-                            <TrendingUp className="w-3.5 h-3.5" /> Counteroffer
-                          </button>
-                          <button 
-                            onClick={() => handleNegotiationAction(neg.id, 'reject')}
-                            className="bg-rose-600 hover:bg-rose-700 text-white font-bold px-4 py-2 rounded-xl text-xs flex items-center gap-1 shadow-sm"
-                          >
-                            <X className="w-3.5 h-3.5" /> Reject
-                          </button>
-                        </div>
-                      )}
                     </div>
                   </div>
                 ))
@@ -1450,25 +1701,6 @@ export default function App() {
                 <div className="text-xs font-bold text-stone-400 uppercase">Successful Orders</div>
                 <div className="text-2xl font-extrabold text-stone-900">{orders.length} Orders</div>
                 <div className="text-xs text-stone-500">Secured & Delivered</div>
-              </div>
-            </div>
-
-            {/* DELIVERY PARTNERS MANAGEMENT */}
-            <div className="bg-white p-8 rounded-3xl border border-stone-200 shadow-sm space-y-6">
-              <h3 className="text-xl font-bold text-stone-900 flex items-center gap-2">
-                <Truck className="w-5 h-5 text-emerald-700" />
-                <span>Integrated Logistics & Delivery Partners</span>
-              </h3>
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-                {deliveryPartners.map(partner => (
-                  <div key={partner.id} className="bg-stone-50 p-5 rounded-2xl border border-stone-200 space-y-2">
-                    <div className="font-bold text-stone-900">{partner.name}</div>
-                    <div className="text-xs text-emerald-700 font-semibold">{partner.type}</div>
-                    <div className="text-xs text-stone-500">Phone: {partner.phone}</div>
-                    <div className="text-xs text-stone-600 font-medium">Coverage: {partner.regionsCovered.join(', ')}</div>
-                    <div className="text-xs font-bold text-stone-700 pt-2 border-t border-stone-200">Active Deliveries: {partner.activeOrdersCount}</div>
-                  </div>
-                ))}
               </div>
             </div>
           </div>
@@ -1631,7 +1863,7 @@ export default function App() {
               <div>
                 <label className="block text-xs font-bold text-stone-700 mb-1">Your Name & Phone</label>
                 <div className="grid grid-cols-2 gap-2">
-                  <input type="text" name="buyerName" required placeholder="Full Name" defaultValue="Kwame Buyer" className="bg-stone-50 border border-stone-200 rounded-xl px-4 py-2.5 text-sm" />
+                  <input type="text" name="buyerName" required placeholder="Full Name" defaultValue={currentUser.name} className="bg-stone-50 border border-stone-200 rounded-xl px-4 py-2.5 text-sm" />
                   <input type="text" name="buyerPhone" required placeholder="+233..." defaultValue="+233 24 555 1234" className="bg-stone-50 border border-stone-200 rounded-xl px-4 py-2.5 text-sm" />
                 </div>
               </div>
@@ -1661,7 +1893,7 @@ export default function App() {
             <form onSubmit={handleCheckoutSubmit} className="space-y-4">
               <div>
                 <label className="block text-xs font-bold text-stone-700 mb-1">Full Name</label>
-                <input type="text" name="buyerName" required defaultValue="Akosua Serwaa" className="w-full bg-stone-50 border border-stone-200 rounded-xl px-4 py-2.5 text-sm" />
+                <input type="text" name="buyerName" required defaultValue={currentUser.name} className="w-full bg-stone-50 border border-stone-200 rounded-xl px-4 py-2.5 text-sm" />
               </div>
               <div className="grid grid-cols-2 gap-2">
                 <div>
@@ -1670,7 +1902,7 @@ export default function App() {
                 </div>
                 <div>
                   <label className="block text-xs font-bold text-stone-700 mb-1">Email Address</label>
-                  <input type="email" name="buyerEmail" required defaultValue="akosua@gmail.com" className="w-full bg-stone-50 border border-stone-200 rounded-xl px-4 py-2.5 text-sm" />
+                  <input type="email" name="buyerEmail" required defaultValue={currentUser.email} className="w-full bg-stone-50 border border-stone-200 rounded-xl px-4 py-2.5 text-sm" />
                 </div>
               </div>
               <div>
@@ -1744,7 +1976,7 @@ export default function App() {
               <li className="cursor-pointer hover:text-white" onClick={() => setActiveTab('browse')}>Browse Fresh Produce</li>
               <li className="cursor-pointer hover:text-white" onClick={() => setActiveTab('negotiations')}>Price Negotiation System</li>
               <li className="cursor-pointer hover:text-white" onClick={() => setActiveTab('bulk')}>Bulk Orders for Restaurants</li>
-              <li className="cursor-pointer hover:text-white" onClick={() => setActiveTab('ai-advisor')}>Gemini AI Agro Advisor</li>
+              <li className="keyword hover:text-white" onClick={() => setActiveTab('ai-advisor')}>Gemini AI Agro Advisor</li>
             </ul>
           </div>
           <div>
